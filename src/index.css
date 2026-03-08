@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary-blue: #0A3D62;
+  --color-accent-teal: #17A589;
+  --color-accent-blue: #4DA3FF;
+  
+  --color-success: #2ECC71;
+  --color-warning: #F5B041;
+  --color-error: #E74C3C;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+  }
+}
+
+/* Glassmorphism Utilities */
+.glass {
+  @apply bg-white/60 dark:bg-[#0B1F3A]/55 backdrop-blur-lg border border-white/40 dark:border-white/10;
+}
+
+.glass-dark {
+  @apply bg-[#0F2846]/55 backdrop-blur-lg border border-white/10;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 dark:bg-gray-700 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400 dark:bg-gray-600;
+}
